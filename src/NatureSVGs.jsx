@@ -1384,6 +1384,832 @@ export const MountainSVG = ({ opacity = 1 }) => (
        </svg>
 );
 
+// New nature SVGs
+export const BambooSVG = ({ opacity = 1 }) => (
+       <svg
+              viewBox="0 0 200 260"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              style={{ opacity }}>
+              {/* Bamboo stalks */}
+              <path
+                     d="M85 260 Q83 220 85 180 Q87 140 85 100 Q83 60 85 20"
+                     stroke="currentColor"
+                     strokeWidth="3"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.7"
+              />
+              <path
+                     d="M115 260 Q117 220 115 180 Q113 140 115 100 Q117 60 115 20"
+                     stroke="currentColor"
+                     strokeWidth="2.8"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.75"
+              />
+              <path
+                     d="M100 260 Q98 220 100 180 Q102 140 100 100 Q98 60 100 20"
+                     stroke="currentColor"
+                     strokeWidth="3.2"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.8"
+              />
+              {/* Joint rings */}
+              {[60, 100, 140, 180, 220].map((y, i) => (
+                     <ellipse
+                            key={i}
+                            cx="100"
+                            cy={y}
+                            rx="12"
+                            ry="2"
+                            fill="currentColor"
+                            fillOpacity="0.6"
+                     />
+              ))}
+              {[55, 95, 135, 175, 215].map((y, i) => (
+                     <ellipse
+                            key={`l${i}`}
+                            cx="85"
+                            cy={y}
+                            rx="10"
+                            ry="1.8"
+                            fill="currentColor"
+                            fillOpacity="0.55"
+                     />
+              ))}
+              {[65, 105, 145, 185, 225].map((y, i) => (
+                     <ellipse
+                            key={`r${i}`}
+                            cx="115"
+                            cy={y}
+                            rx="10"
+                            ry="1.8"
+                            fill="currentColor"
+                            fillOpacity="0.55"
+                     />
+              ))}
+              {/* Leaves */}
+              {[
+                     [75, 45, -25],
+                     [125, 35, 20],
+                     [70, 85, -30],
+                     [130, 75, 25],
+                     [78, 125, -20],
+                     [122, 115, 15],
+                     [72, 165, -35],
+                     [128, 155, 30],
+                     [80, 205, -25],
+                     [120, 195, 20],
+              ].map(([x, y, r], i) => (
+                     <ellipse
+                            key={i}
+                            cx={x}
+                            cy={y}
+                            rx="18"
+                            ry="8"
+                            fill="currentColor"
+                            fillOpacity="0.4"
+                            transform={`rotate(${r} ${x} ${y})`}
+                     />
+              ))}
+              {/* Small shoots */}
+              <path
+                     d="M95 250 Q93 235 95 220"
+                     stroke="currentColor"
+                     strokeWidth="1.5"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.5"
+              />
+              <ellipse
+                     cx="95"
+                     cy="215"
+                     rx="4"
+                     ry="8"
+                     fill="currentColor"
+                     fillOpacity="0.3"
+              />
+       </svg>
+);
+
+export const PineSVG = ({ opacity = 1 }) => (
+       <svg
+              viewBox="0 0 200 260"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              style={{ opacity }}>
+              {/* Main trunk */}
+              <path
+                     d="M100 260 Q98 220 100 180 Q102 140 100 100 Q98 60 100 20"
+                     stroke="currentColor"
+                     strokeWidth="3.5"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.7"
+              />
+              {/* Bark texture lines */}
+              <path
+                     d="M95 240 Q97 220 95 200"
+                     stroke="currentColor"
+                     strokeWidth="0.8"
+                     strokeOpacity="0.3"
+              />
+              <path
+                     d="M105 230 Q103 210 105 190"
+                     stroke="currentColor"
+                     strokeWidth="0.8"
+                     strokeOpacity="0.3"
+              />
+              {/* Lower branches */}
+              <path
+                     d="M100 180 Q75 170 50 175"
+                     stroke="currentColor"
+                     strokeWidth="2.5"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.6"
+              />
+              <path
+                     d="M100 180 Q125 170 150 175"
+                     stroke="currentColor"
+                     strokeWidth="2.5"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.6"
+              />
+              {/* Middle branches */}
+              <path
+                     d="M100 140 Q70 125 40 135"
+                     stroke="currentColor"
+                     strokeWidth="2.2"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.65"
+              />
+              <path
+                     d="M100 140 Q130 125 160 135"
+                     stroke="currentColor"
+                     strokeWidth="2.2"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.65"
+              />
+              {/* Upper branches */}
+              <path
+                     d="M100 100 Q65 80 30 95"
+                     stroke="currentColor"
+                     strokeWidth="2"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.7"
+              />
+              <path
+                     d="M100 100 Q135 80 170 95"
+                     stroke="currentColor"
+                     strokeWidth="2"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.7"
+              />
+              {/* Pine needles - layered triangles */}
+              {/* Lower level */}
+              <path
+                     d="M50 175 L75 165 L100 180 L125 165 L150 175 L125 185 L100 180 L75 185 Z"
+                     fill="currentColor"
+                     fillOpacity="0.35"
+              />
+              {/* Middle level */}
+              <path
+                     d="M40 135 L70 120 L100 140 L130 120 L160 135 L130 150 L100 140 L70 150 Z"
+                     fill="currentColor"
+                     fillOpacity="0.4"
+              />
+              {/* Upper level */}
+              <path
+                     d="M30 95 L65 75 L100 100 L135 75 L170 95 L135 115 L100 100 L65 115 Z"
+                     fill="currentColor"
+                     fillOpacity="0.45"
+              />
+              {/* Top cluster */}
+              <path
+                     d="M20 55 L60 35 L100 60 L140 35 L180 55 L140 75 L100 60 L60 75 Z"
+                     fill="currentColor"
+                     fillOpacity="0.5"
+              />
+              {/* Pine cones */}
+              <ellipse
+                     cx="85"
+                     cy="170"
+                     rx="3"
+                     ry="6"
+                     fill="currentColor"
+                     fillOpacity="0.6"
+              />
+              <ellipse
+                     cx="115"
+                     cy="172"
+                     rx="3"
+                     ry="6"
+                     fill="currentColor"
+                     fillOpacity="0.6"
+              />
+              <ellipse
+                     cx="75"
+                     cy="130"
+                     rx="2.5"
+                     ry="5"
+                     fill="currentColor"
+                     fillOpacity="0.55"
+              />
+              <ellipse
+                     cx="125"
+                     cy="132"
+                     rx="2.5"
+                     ry="5"
+                     fill="currentColor"
+                     fillOpacity="0.55"
+              />
+       </svg>
+);
+
+export const OrchidSVG = ({ opacity = 1 }) => (
+       <svg
+              viewBox="0 0 200 260"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              style={{ opacity }}>
+              {/* Stem */}
+              <path
+                     d="M100 260 Q98 220 100 180 Q102 140 100 100 Q98 60 100 20"
+                     stroke="currentColor"
+                     strokeWidth="2"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.6"
+              />
+              {/* Leaves */}
+              <ellipse
+                     cx="85"
+                     cy="200"
+                     rx="25"
+                     ry="8"
+                     fill="currentColor"
+                     fillOpacity="0.3"
+                     transform="rotate(-20 85 200)"
+              />
+              <ellipse
+                     cx="115"
+                     cy="195"
+                     rx="22"
+                     ry="7"
+                     fill="currentColor"
+                     fillOpacity="0.3"
+                     transform="rotate(25 115 195)"
+              />
+              <ellipse
+                     cx="90"
+                     cy="160"
+                     rx="20"
+                     ry="6"
+                     fill="currentColor"
+                     fillOpacity="0.28"
+                     transform="rotate(-15 90 160)"
+              />
+              <ellipse
+                     cx="110"
+                     cy="155"
+                     rx="18"
+                     ry="5.5"
+                     fill="currentColor"
+                     fillOpacity="0.28"
+                     transform="rotate(20 110 155)"
+              />
+              {/* Main flower */}
+              {/* Sepals */}
+              <ellipse
+                     cx="100"
+                     cy="85"
+                     rx="8"
+                     ry="18"
+                     fill="currentColor"
+                     fillOpacity="0.35"
+                     transform="rotate(0 100 85)"
+              />
+              <ellipse
+                     cx="100"
+                     cy="85"
+                     rx="7"
+                     ry="16"
+                     fill="currentColor"
+                     fillOpacity="0.35"
+                     transform="rotate(72 100 85)"
+              />
+              <ellipse
+                     cx="100"
+                     cy="85"
+                     rx="7"
+                     ry="16"
+                     fill="currentColor"
+                     fillOpacity="0.35"
+                     transform="rotate(144 100 85)"
+              />
+              {/* Petals */}
+              <ellipse
+                     cx="100"
+                     cy="75"
+                     rx="6"
+                     ry="14"
+                     fill="currentColor"
+                     fillOpacity="0.45"
+                     transform="rotate(36 100 75)"
+              />
+              <ellipse
+                     cx="100"
+                     cy="75"
+                     rx="6"
+                     ry="14"
+                     fill="currentColor"
+                     fillOpacity="0.45"
+                     transform="rotate(108 100 75)"
+              />
+              {/* Lip */}
+              <ellipse
+                     cx="100"
+                     cy="95"
+                     rx="5"
+                     ry="12"
+                     fill="currentColor"
+                     fillOpacity="0.5"
+                     transform="rotate(0 100 95)"
+              />
+              {/* Center details */}
+              <circle
+                     cx="100"
+                     cy="80"
+                     r="4"
+                     fill="currentColor"
+                     fillOpacity="0.6"
+              />
+              <circle
+                     cx="100"
+                     cy="80"
+                     r="2"
+                     fill="currentColor"
+                     fillOpacity="0.4"
+              />
+              {/* Buds */}
+              <ellipse
+                     cx="95"
+                     cy="110"
+                     rx="4"
+                     ry="8"
+                     fill="currentColor"
+                     fillOpacity="0.4"
+              />
+              <ellipse
+                     cx="105"
+                     cy="115"
+                     rx="3.5"
+                     ry="7"
+                     fill="currentColor"
+                     fillOpacity="0.35"
+              />
+              {/* Small flowers on side stems */}
+              <path
+                     d="M88 130 Q85 115 88 100"
+                     stroke="currentColor"
+                     strokeWidth="1"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.4"
+              />
+              <circle
+                     cx="88"
+                     cy="95"
+                     r="3"
+                     fill="currentColor"
+                     fillOpacity="0.4"
+              />
+              <path
+                     d="M112 135 Q115 120 112 105"
+                     stroke="currentColor"
+                     strokeWidth="1"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.4"
+              />
+              <circle
+                     cx="112"
+                     cy="100"
+                     r="2.5"
+                     fill="currentColor"
+                     fillOpacity="0.35"
+              />
+       </svg>
+);
+
+export const ChrysanthemumSVG = ({ opacity = 1 }) => (
+       <svg
+              viewBox="0 0 200 260"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              style={{ opacity }}>
+              {/* Stem */}
+              <path
+                     d="M100 260 Q98 220 100 180 Q102 140 100 100 Q98 60 100 20"
+                     stroke="currentColor"
+                     strokeWidth="2.5"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.6"
+              />
+              {/* Leaves */}
+              <ellipse
+                     cx="85"
+                     cy="200"
+                     rx="18"
+                     ry="6"
+                     fill="currentColor"
+                     fillOpacity="0.3"
+                     transform="rotate(-30 85 200)"
+              />
+              <ellipse
+                     cx="115"
+                     cy="190"
+                     rx="16"
+                     ry="5"
+                     fill="currentColor"
+                     fillOpacity="0.3"
+                     transform="rotate(35 115 190)"
+              />
+              <ellipse
+                     cx="90"
+                     cy="150"
+                     rx="14"
+                     ry="4.5"
+                     fill="currentColor"
+                     fillOpacity="0.28"
+                     transform="rotate(-25 90 150)"
+              />
+              <ellipse
+                     cx="110"
+                     cy="145"
+                     rx="12"
+                     ry="4"
+                     fill="currentColor"
+                     fillOpacity="0.28"
+                     transform="rotate(30 110 145)"
+              />
+              {/* Main flower - layered petals */}
+              {/* Outer ring */}
+              {[0, 40, 80, 120, 160, 200, 240, 280, 320].map((a, i) => {
+                     const rad = (a * Math.PI) / 180;
+                     return (
+                            <ellipse
+                                   key={`o${i}`}
+                                   cx={100 + 18 * Math.cos(rad)}
+                                   cy={80 + 18 * Math.sin(rad)}
+                                   rx="4"
+                                   ry="12"
+                                   fill="currentColor"
+                                   fillOpacity="0.35"
+                                   transform={`rotate(${a + 90} ${100 + 18 * Math.cos(rad)} ${80 + 18 * Math.sin(rad)})`}
+                            />
+                     );
+              })}
+              {/* Middle ring */}
+              {[20, 60, 100, 140, 180, 220, 260, 300, 340].map((a, i) => {
+                     const rad = (a * Math.PI) / 180;
+                     return (
+                            <ellipse
+                                   key={`m${i}`}
+                                   cx={100 + 12 * Math.cos(rad)}
+                                   cy={78 + 12 * Math.sin(rad)}
+                                   rx="3.5"
+                                   ry="10"
+                                   fill="currentColor"
+                                   fillOpacity="0.45"
+                                   transform={`rotate(${a + 90} ${100 + 12 * Math.cos(rad)} ${78 + 12 * Math.sin(rad)})`}
+                            />
+                     );
+              })}
+              {/* Inner ring */}
+              {[0, 45, 90, 135, 180, 225, 270, 315].map((a, i) => {
+                     const rad = (a * Math.PI) / 180;
+                     return (
+                            <ellipse
+                                   key={`i${i}`}
+                                   cx={100 + 6 * Math.cos(rad)}
+                                   cy={76 + 6 * Math.sin(rad)}
+                                   rx="3"
+                                   ry="8"
+                                   fill="currentColor"
+                                   fillOpacity="0.55"
+                                   transform={`rotate(${a + 90} ${100 + 6 * Math.cos(rad)} ${76 + 6 * Math.sin(rad)})`}
+                            />
+                     );
+              })}
+              {/* Center */}
+              <circle
+                     cx="100"
+                     cy="78"
+                     r="6"
+                     fill="currentColor"
+                     fillOpacity="0.6"
+              />
+              <circle
+                     cx="100"
+                     cy="78"
+                     r="3"
+                     fill="currentColor"
+                     fillOpacity="0.4"
+              />
+              {/* Buds */}
+              <ellipse
+                     cx="95"
+                     cy="110"
+                     rx="4"
+                     ry="8"
+                     fill="currentColor"
+                     fillOpacity="0.4"
+              />
+              <ellipse
+                     cx="105"
+                     cy="115"
+                     rx="3.5"
+                     ry="7"
+                     fill="currentColor"
+                     fillOpacity="0.35"
+              />
+              {/* Small side flowers */}
+              <circle
+                     cx="88"
+                     cy="95"
+                     r="4"
+                     fill="currentColor"
+                     fillOpacity="0.4"
+              />
+              <circle
+                     cx="112"
+                     cy="100"
+                     r="3.5"
+                     fill="currentColor"
+                     fillOpacity="0.35"
+              />
+       </svg>
+);
+
+export const WillowSVG = ({ opacity = 1 }) => (
+       <svg
+              viewBox="0 0 200 260"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              style={{ opacity }}>
+              {/* Main trunk */}
+              <path
+                     d="M100 260 Q102 220 98 180 Q96 140 100 100 Q104 60 100 20"
+                     stroke="currentColor"
+                     strokeWidth="3"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.7"
+              />
+              {/* Curving branches */}
+              <path
+                     d="M100 160 Q120 140 140 130 Q160 120 180 125"
+                     stroke="currentColor"
+                     strokeWidth="2.5"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.6"
+              />
+              <path
+                     d="M100 140 Q85 120 70 110 Q55 100 40 105"
+                     stroke="currentColor"
+                     strokeWidth="2.5"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.6"
+              />
+              <path
+                     d="M100 120 Q130 100 155 90 Q175 85 190 88"
+                     stroke="currentColor"
+                     strokeWidth="2.2"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.65"
+              />
+              <path
+                     d="M100 100 Q75 80 50 70 Q30 65 15 68"
+                     stroke="currentColor"
+                     strokeWidth="2.2"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.65"
+              />
+              <path
+                     d="M100 80 Q115 60 135 50 Q155 45 170 48"
+                     stroke="currentColor"
+                     strokeWidth="2"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.7"
+              />
+              <path
+                     d="M100 60 Q80 40 60 30 Q40 25 25 28"
+                     stroke="currentColor"
+                     strokeWidth="2"
+                     strokeLinecap="round"
+                     fill="none"
+                     strokeOpacity="0.7"
+              />
+              {/* Leaves - long and narrow */}
+              {[
+                     [145, 125, -45],
+                     [175, 120, -30],
+                     [185, 85, -50],
+                     [165, 45, -35],
+                     [55, 105, 40],
+                     [25, 100, 25],
+                     [15, 68, 45],
+                     [35, 28, 30],
+                     [130, 85, -40],
+                     [150, 55, -25],
+                     [70, 65, 35],
+                     [50, 35, 20],
+                     [110, 45, -15],
+                     [90, 25, 10],
+              ].map(([x, y, r], i) => (
+                     <ellipse
+                            key={i}
+                            cx={x}
+                            cy={y}
+                            rx="12"
+                            ry="4"
+                            fill="currentColor"
+                            fillOpacity={0.35 + (i % 3) * 0.05}
+                            transform={`rotate(${r} ${x} ${y})`}
+                     />
+              ))}
+              {/* Catkins (willow flowers) */}
+              {[
+                     [142, 132],
+                     [172, 127],
+                     [182, 92],
+                     [162, 52],
+                     [58, 112],
+                     [28, 107],
+                     [18, 75],
+                     [38, 35],
+              ].map(([x, y], i) => (
+                     <ellipse
+                            key={i}
+                            cx={x}
+                            cy={y}
+                            rx="3"
+                            ry="8"
+                            fill="currentColor"
+                            fillOpacity="0.5"
+                     />
+              ))}
+              {/* Ground */}
+              <path
+                     d="M10 258 Q100 252 190 258"
+                     stroke="currentColor"
+                     strokeWidth="0.8"
+                     fill="none"
+                     strokeOpacity="0.2"
+              />
+       </svg>
+);
+
+export const SpaceSVG = ({ opacity = 1 }) => (
+       <svg
+              viewBox="0 0 200 260"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              style={{ opacity }}>
+              {/* Stars */}
+              <circle
+                     cx="30"
+                     cy="40"
+                     r="1"
+                     fill="currentColor"
+                     opacity="0.8"
+              />
+              <circle
+                     cx="80"
+                     cy="60"
+                     r="1.5"
+                     fill="currentColor"
+                     opacity="0.6"
+              />
+              <circle
+                     cx="150"
+                     cy="30"
+                     r="1"
+                     fill="currentColor"
+                     opacity="0.9"
+              />
+              <circle
+                     cx="120"
+                     cy="90"
+                     r="1.2"
+                     fill="currentColor"
+                     opacity="0.7"
+              />
+              <circle
+                     cx="50"
+                     cy="120"
+                     r="1"
+                     fill="currentColor"
+                     opacity="0.8"
+              />
+              <circle
+                     cx="170"
+                     cy="100"
+                     r="1.5"
+                     fill="currentColor"
+                     opacity="0.5"
+              />
+              <circle
+                     cx="20"
+                     cy="160"
+                     r="1"
+                     fill="currentColor"
+                     opacity="0.9"
+              />
+              <circle
+                     cx="100"
+                     cy="140"
+                     r="1.2"
+                     fill="currentColor"
+                     opacity="0.6"
+              />
+              <circle
+                     cx="180"
+                     cy="180"
+                     r="1"
+                     fill="currentColor"
+                     opacity="0.7"
+              />
+              <circle
+                     cx="60"
+                     cy="200"
+                     r="1.5"
+                     fill="currentColor"
+                     opacity="0.8"
+              />
+              <circle
+                     cx="140"
+                     cy="220"
+                     r="1"
+                     fill="currentColor"
+                     opacity="0.6"
+              />
+              {/* Planet */}
+              <circle
+                     cx="100"
+                     cy="180"
+                     r="25"
+                     fill="currentColor"
+                     opacity="0.3"
+              />
+              <circle
+                     cx="100"
+                     cy="180"
+                     r="20"
+                     stroke="currentColor"
+                     strokeWidth="1"
+                     fill="none"
+                     opacity="0.5"
+              />
+              {/* Rings */}
+              <ellipse
+                     cx="100"
+                     cy="180"
+                     rx="35"
+                     ry="5"
+                     stroke="currentColor"
+                     strokeWidth="0.8"
+                     fill="none"
+                     opacity="0.4"
+              />
+              <ellipse
+                     cx="100"
+                     cy="180"
+                     rx="40"
+                     ry="6"
+                     stroke="currentColor"
+                     strokeWidth="0.6"
+                     fill="none"
+                     opacity="0.3"
+              />
+       </svg>
+);
+
 // eslint-disable-next-line react-refresh/only-export-components
 export const SVG_MAP = {
        reeds: ReedsSVG,
@@ -1396,4 +2222,10 @@ export const SVG_MAP = {
        geese: GeeseSVG,
        lotus: LotusSVG,
        mountain: MountainSVG,
+       bamboo: BambooSVG,
+       pine: PineSVG,
+       orchid: OrchidSVG,
+       chrysanthemum: ChrysanthemumSVG,
+       willow: WillowSVG,
+       space: SpaceSVG,
 };
